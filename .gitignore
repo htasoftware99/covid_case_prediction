@@ -1,0 +1,6 @@
+__pycache__
+processed
+venv
+best_seq2seq_model.pt
+owid-covid-data.csv
+spain_new_cases.csv
